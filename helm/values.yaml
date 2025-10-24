@@ -1,0 +1,6 @@
+image:
+  repository: rl-sim
+  tag: latest
+service:
+  type: ClusterIP
+  port: 8080

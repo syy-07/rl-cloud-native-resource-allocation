@@ -1,0 +1,6 @@
+apiVersion: v2
+name: rl-scheduler-sim
+description: Demo chart to run the simulator as a service
+type: application
+version: 0.1.0
+appVersion: "0.1.0"

@@ -1,0 +1,26 @@
+seed: 42
+horizon: 400
+cluster:
+  nodes:
+    - name: n1
+      cpu: 8
+      mem: 32
+      energy_watts_idle: 40
+      energy_watts_max: 120
+      cost_per_hour: 0.20
+    - name: n2
+      cpu: 16
+      mem: 64
+      energy_watts_idle: 60
+      energy_watts_max: 200
+      cost_per_hour: 0.40
+workload:
+  arrival_rate: 0.6
+  cpu_demand_mean: 1.2
+  mem_demand_mean: 1.0
+  slo_deadline_steps: 10
+reward:
+  w_slo: -2.0
+  w_util: 0.5
+  w_energy: -0.2
+  w_cost: -0.3

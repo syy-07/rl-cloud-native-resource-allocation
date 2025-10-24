@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "RL for Dynamic Resource Allocation in Cloud‑Native Distributed Systems"
+authors:
+  - family-names: "YourLastName"
+    given-names: "YourFirstName"
+version: "0.1.0"
+date-released: "2025-10-23"
+repository-code: "https://example.com/your/repo"

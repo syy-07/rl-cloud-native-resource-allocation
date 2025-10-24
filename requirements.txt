@@ -1,0 +1,9 @@
+numpy
+pandas
+pyyaml
+matplotlib
+scipy
+tqdm
+pytest
+flake8
+mypy
